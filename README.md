@@ -7,4 +7,4 @@ Per convenzione il codice verrà commentato ESCLUSIVAMENTE IN INGLESE, e non ver
 
 ## Latest Important update
 
-22/12/2026, added main logic to the Main class, first variables and constructor to the Message class.
+22/12/2026 Updated main logic.
